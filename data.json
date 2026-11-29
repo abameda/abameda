@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T11:57:44.175Z",
+  "generatedAt": "2026-11-29T12:08:50.411Z",
   "user": {
     "login": "abameda",
     "name": "Abdelhmeed Elshorbagy",
@@ -119,7 +119,7 @@
       "url": "https://github.com/abameda/abameda",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-11-27T12:42:26Z",
+      "pushedAt": "2026-11-28T11:57:46Z",
       "createdAt": "2026-01-16T13:59:49Z",
       "primaryLanguage": "JavaScript",
       "languages": [
@@ -505,41 +505,6 @@
     }
   ],
   "calendar": [
-    {
-      "date": "2025-11-23",
-      "count": 0,
-      "weekday": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0,
-      "weekday": 1
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0,
-      "weekday": 2
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0,
-      "weekday": 3
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "weekday": 4
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "weekday": 5
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "weekday": 6
-    },
     {
       "date": "2025-11-30",
       "count": 0,
@@ -2359,6 +2324,11 @@
       "date": "2026-11-28",
       "count": 0,
       "weekday": 6
+    },
+    {
+      "date": "2026-11-29",
+      "count": 0,
+      "weekday": 0
     }
   ]
 }
