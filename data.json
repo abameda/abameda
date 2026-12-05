@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T04:31:33.234Z",
+  "generatedAt": "2026-12-05T12:12:59.812Z",
   "user": {
     "login": "abameda",
     "name": "Abdelhmeed Elshorbagy",
@@ -11,13 +11,13 @@
   "totals": {
     "publicRepos": 12,
     "stars": 0,
-    "contributionsLastYear": 350,
-    "commitsLastYear": 314,
-    "pullRequestsLastYear": 26,
+    "contributionsLastYear": 355,
+    "commitsLastYear": 316,
+    "pullRequestsLastYear": 28,
     "issuesLastYear": 0,
     "privateContributionsLastYear": 0,
-    "contributionsLast30Days": 34,
-    "currentStreakDays": 0,
+    "contributionsLast30Days": 39,
+    "currentStreakDays": 1,
     "longestStreakDays": 7,
     "busiestDay": {
       "date": "2026-01-20",
@@ -31,77 +31,70 @@
       "color": "#3178c6",
       "bytes": 3053785,
       "repos": 8,
-      "share": 0.4015
+      "share": 0.492
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "bytes": 2617746,
+      "bytes": 1221205,
       "repos": 5,
-      "share": 0.3442
+      "share": 0.1967
     },
     {
       "name": "Jupyter Notebook",
       "color": "#DA5B0B",
       "bytes": 674094,
       "repos": 1,
-      "share": 0.0886
+      "share": 0.1086
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
       "bytes": 578696,
       "repos": 12,
-      "share": 0.0761
+      "share": 0.0932
     },
     {
       "name": "Python",
       "color": "#3572A5",
       "bytes": 427927,
       "repos": 2,
-      "share": 0.0563
+      "share": 0.0689
     },
     {
       "name": "CSS",
       "color": "#663399",
       "bytes": 187460,
       "repos": 11,
-      "share": 0.0246
+      "share": 0.0302
     },
     {
       "name": "Astro",
       "color": "#ff5a03",
       "bytes": 27546,
       "repos": 1,
-      "share": 0.0036
+      "share": 0.0044
     },
     {
       "name": "PowerShell",
       "color": "#012456",
       "bytes": 18648,
       "repos": 1,
-      "share": 0.0025
+      "share": 0.003
     },
     {
       "name": "PLpgSQL",
       "color": "#336790",
       "bytes": 15963,
       "repos": 3,
-      "share": 0.0021
-    },
-    {
-      "name": "Standard ML",
-      "color": "#dc566d",
-      "bytes": 2122,
-      "repos": 1,
-      "share": 0.0003
+      "share": 0.0026
     },
     {
       "name": "Batchfile",
       "color": "#C1F12E",
       "bytes": 1023,
       "repos": 1,
-      "share": 0.0001
+      "share": 0.0002
     },
     {
       "name": "Shell",
@@ -113,38 +106,20 @@
   ],
   "repos": [
     {
-      "name": "abameda",
-      "description": null,
-      "homepage": null,
-      "url": "https://github.com/abameda/abameda",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-03T02:36:45Z",
-      "createdAt": "2026-01-16T13:59:49Z",
-      "primaryLanguage": "JavaScript",
-      "languages": [
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "bytes": 402143
-        }
-      ]
-    },
-    {
       "name": "R5_DEPI_Final_Project",
       "description": "this repo for DEPI R5 Final Project ",
       "homepage": "https://r5depifinalproject.vercel.app",
       "url": "https://github.com/abameda/R5_DEPI_Final_Project",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-11-29T21:01:24Z",
+      "pushedAt": "2026-12-04T21:12:28Z",
       "createdAt": "2026-10-07T12:45:32Z",
       "primaryLanguage": "HTML",
       "languages": [
         {
           "name": "HTML",
           "color": "#e34c26",
-          "bytes": 2467615
+          "bytes": 1071074
         },
         {
           "name": "Jupyter Notebook",
@@ -170,11 +145,24 @@
           "name": "JavaScript",
           "color": "#f1e05a",
           "bytes": 4263
-        },
+        }
+      ]
+    },
+    {
+      "name": "abameda",
+      "description": null,
+      "homepage": null,
+      "url": "https://github.com/abameda/abameda",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-04T04:31:35Z",
+      "createdAt": "2026-01-16T13:59:49Z",
+      "primaryLanguage": "JavaScript",
+      "languages": [
         {
-          "name": "Standard ML",
-          "color": "#dc566d",
-          "bytes": 2122
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 402143
         }
       ]
     },
@@ -2352,8 +2340,13 @@
     },
     {
       "date": "2026-12-04",
-      "count": 0,
+      "count": 5,
       "weekday": 5
+    },
+    {
+      "date": "2026-12-05",
+      "count": 0,
+      "weekday": 6
     }
   ]
 }
