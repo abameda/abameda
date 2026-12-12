@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T19:48:17.844Z",
+  "generatedAt": "2026-12-12T18:30:39.305Z",
   "user": {
     "login": "abameda",
     "name": "Abdelhmeed Elshorbagy",
@@ -9,14 +9,14 @@
     "following": 2
   },
   "totals": {
-    "publicRepos": 12,
+    "publicRepos": 11,
     "stars": 0,
-    "contributionsLastYear": 361,
-    "commitsLastYear": 321,
-    "pullRequestsLastYear": 29,
+    "contributionsLastYear": 298,
+    "commitsLastYear": 267,
+    "pullRequestsLastYear": 21,
     "issuesLastYear": 0,
     "privateContributionsLastYear": 0,
-    "contributionsLast30Days": 42,
+    "contributionsLast30Days": 8,
     "currentStreakDays": 1,
     "longestStreakDays": 7,
     "busiestDay": {
@@ -29,79 +29,72 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 3053785,
-      "repos": 8,
-      "share": 0.492
-    },
-    {
-      "name": "HTML",
-      "color": "#e34c26",
-      "bytes": 1221205,
-      "repos": 5,
-      "share": 0.1967
-    },
-    {
-      "name": "Jupyter Notebook",
-      "color": "#DA5B0B",
-      "bytes": 674094,
-      "repos": 1,
-      "share": 0.1086
+      "bytes": 2495491,
+      "repos": 7,
+      "share": 0.6944
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 578696,
-      "repos": 12,
-      "share": 0.0932
-    },
-    {
-      "name": "Python",
-      "color": "#3572A5",
-      "bytes": 427927,
-      "repos": 2,
-      "share": 0.0689
+      "bytes": 574433,
+      "repos": 11,
+      "share": 0.1598
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "bytes": 187460,
-      "repos": 11,
-      "share": 0.0302
+      "bytes": 180825,
+      "repos": 10,
+      "share": 0.0503
+    },
+    {
+      "name": "HTML",
+      "color": "#e34c26",
+      "bytes": 150131,
+      "repos": 4,
+      "share": 0.0418
+    },
+    {
+      "name": "Python",
+      "color": "#3572A5",
+      "bytes": 129028,
+      "repos": 1,
+      "share": 0.0359
     },
     {
       "name": "Astro",
       "color": "#ff5a03",
       "bytes": 27546,
       "repos": 1,
-      "share": 0.0044
+      "share": 0.0077
     },
     {
       "name": "PowerShell",
       "color": "#012456",
       "bytes": 18648,
       "repos": 1,
-      "share": 0.003
+      "share": 0.0052
     },
     {
       "name": "PLpgSQL",
       "color": "#336790",
       "bytes": 15963,
       "repos": 3,
-      "share": 0.0026
+      "share": 0.0044
     },
     {
       "name": "Batchfile",
       "color": "#C1F12E",
       "bytes": 1023,
       "repos": 1,
-      "share": 0.0002
+      "share": 0.0003
     },
     {
       "name": "Shell",
       "color": "#89e051",
       "bytes": 849,
       "repos": 1,
-      "share": 0.0001
+      "share": 0.0002
     }
   ],
   "repos": [
@@ -112,7 +105,7 @@
       "url": "https://github.com/abameda/abameda",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-10T18:31:18Z",
+      "pushedAt": "2026-12-11T19:48:19Z",
       "createdAt": "2026-01-16T13:59:49Z",
       "primaryLanguage": "JavaScript",
       "languages": [
@@ -120,49 +113,6 @@
           "name": "JavaScript",
           "color": "#f1e05a",
           "bytes": 402143
-        }
-      ]
-    },
-    {
-      "name": "R5_DEPI_Final_Project",
-      "description": "this repo for DEPI R5 Final Project ",
-      "homepage": "https://r5depifinalproject.vercel.app",
-      "url": "https://github.com/abameda/R5_DEPI_Final_Project",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-04T21:12:28Z",
-      "createdAt": "2026-10-07T12:45:32Z",
-      "primaryLanguage": "HTML",
-      "languages": [
-        {
-          "name": "HTML",
-          "color": "#e34c26",
-          "bytes": 1071074
-        },
-        {
-          "name": "Jupyter Notebook",
-          "color": "#DA5B0B",
-          "bytes": 674094
-        },
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "bytes": 558294
-        },
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "bytes": 298899
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "bytes": 6635
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "bytes": 4263
         }
       ]
     },
@@ -2015,7 +1965,7 @@
     },
     {
       "date": "2026-10-07",
-      "count": 1,
+      "count": 0,
       "weekday": 3
     },
     {
@@ -2105,7 +2055,7 @@
     },
     {
       "date": "2026-10-25",
-      "count": 18,
+      "count": 0,
       "weekday": 0
     },
     {
@@ -2125,7 +2075,7 @@
     },
     {
       "date": "2026-10-29",
-      "count": 10,
+      "count": 0,
       "weekday": 4
     },
     {
@@ -2205,7 +2155,7 @@
     },
     {
       "date": "2026-11-14",
-      "count": 13,
+      "count": 0,
       "weekday": 6
     },
     {
@@ -2280,7 +2230,7 @@
     },
     {
       "date": "2026-11-29",
-      "count": 18,
+      "count": 0,
       "weekday": 0
     },
     {
@@ -2305,7 +2255,7 @@
     },
     {
       "date": "2026-12-04",
-      "count": 6,
+      "count": 3,
       "weekday": 5
     },
     {
@@ -2342,6 +2292,11 @@
       "date": "2026-12-11",
       "count": 3,
       "weekday": 5
+    },
+    {
+      "date": "2026-12-12",
+      "count": 0,
+      "weekday": 6
     }
   ]
 }
