@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T23:24:38.802Z",
+  "generatedAt": "2026-12-16T14:34:19.644Z",
   "user": {
     "login": "abameda",
     "name": "Abdelhmeed Elshorbagy",
@@ -11,13 +11,13 @@
   "totals": {
     "publicRepos": 11,
     "stars": 0,
-    "contributionsLastYear": 298,
-    "commitsLastYear": 267,
+    "contributionsLastYear": 302,
+    "commitsLastYear": 271,
     "pullRequestsLastYear": 21,
     "issuesLastYear": 0,
     "privateContributionsLastYear": 0,
-    "contributionsLast30Days": 8,
-    "currentStreakDays": 0,
+    "contributionsLast30Days": 12,
+    "currentStreakDays": 1,
     "longestStreakDays": 7,
     "busiestDay": {
       "date": "2026-01-20",
@@ -31,42 +31,42 @@
       "color": "#3178c6",
       "bytes": 2495491,
       "repos": 7,
-      "share": 0.6944
+      "share": 0.6929
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
       "bytes": 574433,
       "repos": 11,
-      "share": 0.1598
+      "share": 0.1595
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "bytes": 180825,
+      "bytes": 180788,
       "repos": 10,
-      "share": 0.0503
+      "share": 0.0502
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "bytes": 150131,
+      "bytes": 157818,
       "repos": 4,
-      "share": 0.0418
+      "share": 0.0438
     },
     {
       "name": "Python",
       "color": "#3572A5",
       "bytes": 129028,
       "repos": 1,
-      "share": 0.0359
+      "share": 0.0358
     },
     {
       "name": "Astro",
       "color": "#ff5a03",
       "bytes": 27546,
       "repos": 1,
-      "share": 0.0077
+      "share": 0.0076
     },
     {
       "name": "PowerShell",
@@ -99,13 +99,41 @@
   ],
   "repos": [
     {
+      "name": "website",
+      "description": null,
+      "homepage": "https://www.abdelhmeed.com",
+      "url": "https://github.com/abameda/website",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-16T09:06:59Z",
+      "createdAt": "2026-07-23T16:09:53Z",
+      "primaryLanguage": "HTML",
+      "languages": [
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 146040
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 88020
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 19113
+        }
+      ]
+    },
+    {
       "name": "abameda",
       "description": null,
       "homepage": null,
       "url": "https://github.com/abameda/abameda",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-14T19:35:50Z",
+      "pushedAt": "2026-12-15T23:24:40Z",
       "createdAt": "2026-01-16T13:59:49Z",
       "primaryLanguage": "JavaScript",
       "languages": [
@@ -265,34 +293,6 @@
           "name": "Shell",
           "color": "#89e051",
           "bytes": 849
-        }
-      ]
-    },
-    {
-      "name": "website",
-      "description": null,
-      "homepage": "https://www.abdelhmeed.com",
-      "url": "https://github.com/abameda/website",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-09-15T03:43:29Z",
-      "createdAt": "2026-07-23T16:09:53Z",
-      "primaryLanguage": "HTML",
-      "languages": [
-        {
-          "name": "HTML",
-          "color": "#e34c26",
-          "bytes": 138353
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "bytes": 88057
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "bytes": 19113
         }
       ]
     },
@@ -2277,6 +2277,11 @@
       "date": "2026-12-15",
       "count": 0,
       "weekday": 2
+    },
+    {
+      "date": "2026-12-16",
+      "count": 4,
+      "weekday": 3
     }
   ]
 }
