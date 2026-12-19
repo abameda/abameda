@@ -27,7 +27,7 @@ rmSync(join(assets, '.preview'), { recursive: true, force: true });
 const ctx = { sheets: 5, files: {} };
 const emit = (name, svg) => { writeFileSync(join(assets, name), svg); ctx.files[name] = Buffer.byteLength(svg); };
 
-emit('hero.svg', hero(profile, data, ctx));
+emit('blueprint-cover.svg', hero(profile, data, ctx));
 
 // sheet order = page order: 02 projects, 02 details, 03 materials, 04 test report, 05 sign-off
 for (const s of [projects, details, materials, report, signoff]) s.build(profile, data, ctx, emit);

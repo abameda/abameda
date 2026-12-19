@@ -4,7 +4,7 @@
 
 **Live data (data.json).** Hero: date, year joined GitHub, public repo count. Project sheets: LAST REVISION (date and age) and MATERIAL (the repo's language bytes as hatched bars). Detail cards: the age of each repo's last push; the plan chest shows the repo count. BOM: the language core sample. Test report: a load histogram of rolling 7-day windows ending today, the last-30-days band, a busiest-day redline on the week that contains it, and a results table (zeros left out; recency shown when there is no activity). REVISIONS lists the 6 latest project pushes and skips the profile repo itself. Sign-off: the seal and approval dates.
 
-**Files.** `build.mjs` is the entry point (it also deletes `assets/.preview` on every build). `lib/`: `svg` (palettes and drawing kit), `data`, `parts`, `hero`, `gears`, `projects`, `drawings-a`, `drawings-b`, `details`, `icons`, `materials`, `report`, `signoff`, `readme`. `fonts/`: Archivo Expanded 800, IBM Plex Mono 500, Kalam. Output: README.md and 22 SVGs, about 1.46 MB in total (largest is hero.svg at 107 KB).
+**Files.** `build.mjs` is the entry point (it also deletes `assets/.preview` on every build). `lib/`: `svg` (palettes and drawing kit), `data`, `parts`, `hero`, `gears`, `projects`, `drawings-a`, `drawings-b`, `details`, `icons`, `materials`, `report`, `signoff`, `readme`. `fonts/`: Archivo Expanded 800, IBM Plex Mono 500, Kalam. Output: README.md and 22 SVGs, about 1.46 MB in total (largest is blueprint-cover.svg at 107 KB).
 
 **Phones.** Each project sheet has a portrait variant (`p-*-m.svg`) served through `<picture><source media="(max-width: 600px)">`; I checked that GitHub's sanitizer keeps it. The README also has a collapsed "Read the drawing set as text" block for phones and screen readers.
 
