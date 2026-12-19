@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-18T09:49:37.724Z",
+  "generatedAt": "2026-12-19T09:24:28.629Z",
   "user": {
     "login": "abameda",
     "name": "Abdelhmeed Elshorbagy",
     "avatarUrl": "https://avatars.githubusercontent.com/u/69761302?u=8f861abc52e925ff0783331e1743b2c4dd6398e6&v=4",
     "createdAt": "2020-08-16T15:26:08Z",
-    "followers": 0,
+    "followers": 1,
     "following": 2
   },
   "totals": {
-    "publicRepos": 11,
+    "publicRepos": 12,
     "stars": 0,
-    "contributionsLastYear": 302,
-    "commitsLastYear": 271,
+    "contributionsLastYear": 307,
+    "commitsLastYear": 275,
     "pullRequestsLastYear": 21,
     "issuesLastYear": 0,
     "privateContributionsLastYear": 0,
-    "contributionsLast30Days": 12,
-    "currentStreakDays": 0,
+    "contributionsLast30Days": 17,
+    "currentStreakDays": 1,
     "longestStreakDays": 7,
     "busiestDay": {
       "date": "2026-01-20",
@@ -29,65 +29,72 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 2495491,
-      "repos": 7,
-      "share": 0.6929
+      "bytes": 2568838,
+      "repos": 8,
+      "share": 0.6271
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 574433,
+      "bytes": 574434,
       "repos": 11,
-      "share": 0.1595
+      "share": 0.1402
+    },
+    {
+      "name": "Jupyter Notebook",
+      "color": "#DA5B0B",
+      "bytes": 355737,
+      "repos": 1,
+      "share": 0.0868
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "bytes": 180788,
-      "repos": 10,
-      "share": 0.0502
-    },
-    {
-      "name": "HTML",
-      "color": "#e34c26",
-      "bytes": 157818,
-      "repos": 4,
-      "share": 0.0438
+      "bytes": 212847,
+      "repos": 11,
+      "share": 0.052
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 129028,
-      "repos": 1,
-      "share": 0.0358
+      "bytes": 160171,
+      "repos": 2,
+      "share": 0.0391
+    },
+    {
+      "name": "HTML",
+      "color": "#e34c26",
+      "bytes": 158403,
+      "repos": 5,
+      "share": 0.0387
     },
     {
       "name": "Astro",
       "color": "#ff5a03",
       "bytes": 27546,
       "repos": 1,
-      "share": 0.0076
+      "share": 0.0067
     },
     {
       "name": "PowerShell",
       "color": "#012456",
       "bytes": 18648,
       "repos": 1,
-      "share": 0.0052
+      "share": 0.0046
     },
     {
       "name": "PLpgSQL",
       "color": "#336790",
       "bytes": 15963,
       "repos": 3,
-      "share": 0.0044
+      "share": 0.0039
     },
     {
       "name": "Batchfile",
       "color": "#C1F12E",
-      "bytes": 1023,
-      "repos": 1,
-      "share": 0.0003
+      "bytes": 3224,
+      "repos": 2,
+      "share": 0.0008
     },
     {
       "name": "Shell",
@@ -105,14 +112,57 @@
       "url": "https://github.com/abameda/abameda",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-17T10:01:51Z",
+      "pushedAt": "2026-12-19T05:27:47Z",
       "createdAt": "2026-01-16T13:59:49Z",
       "primaryLanguage": "JavaScript",
       "languages": [
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "bytes": 402143
+          "bytes": 402144
+        }
+      ]
+    },
+    {
+      "name": "Machine-Learning-Project",
+      "description": null,
+      "homepage": null,
+      "url": "https://github.com/abameda/Machine-Learning-Project",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-19T05:22:35Z",
+      "createdAt": "2026-12-19T05:17:35Z",
+      "primaryLanguage": "Jupyter Notebook",
+      "languages": [
+        {
+          "name": "Jupyter Notebook",
+          "color": "#DA5B0B",
+          "bytes": 355737
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 73347
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 32059
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 31143
+        },
+        {
+          "name": "Batchfile",
+          "color": "#C1F12E",
+          "bytes": 2201
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 585
         }
       ]
     },
@@ -2292,6 +2342,11 @@
       "date": "2026-12-18",
       "count": 0,
       "weekday": 5
+    },
+    {
+      "date": "2026-12-19",
+      "count": 5,
+      "weekday": 6
     }
   ]
 }
