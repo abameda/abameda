@@ -42,4 +42,4 @@
 <sub>Board re-routed daily from live GitHub data · last build 2026.12.18</sub>
 </details>
 
-<p align="center">This profile exists in three worlds: <a href="https://github.com/abameda">The City</a> · <b>The Circuit Board</b> · <a href="https://github.com/abameda/abameda/tree/main/worlds/blueprint#readme">The Blueprint</a></p>
+<p align="center">This profile exists in three worlds: <a href="https://github.com/abameda">The Blueprint</a> · <a href="https://github.com/abameda/abameda/tree/main/worlds/city#readme">The City</a> · <b>The Circuit Board</b></p>

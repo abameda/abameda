@@ -15,9 +15,9 @@ const root = resolve(scripts, '..');
 const { login } = JSON.parse(readFileSync(profilePath, 'utf8'));
 
 const WORLDS = [
-  { key: 'city', name: 'The City', out: '.', url: `https://github.com/${login}` },
+  { key: 'blueprint', name: 'The Blueprint', out: '.', url: `https://github.com/${login}` },
+  { key: 'city', name: 'The City', out: 'worlds/city', url: `https://github.com/${login}/${login}/tree/main/worlds/city#readme` },
   { key: 'circuit', name: 'The Circuit Board', out: 'worlds/circuit', url: `https://github.com/${login}/${login}/tree/main/worlds/circuit#readme` },
-  { key: 'blueprint', name: 'The Blueprint', out: 'worlds/blueprint', url: `https://github.com/${login}/${login}/tree/main/worlds/blueprint#readme` },
 ];
 
 function switcher(current) {
