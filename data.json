@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T09:31:47.886Z",
+  "generatedAt": "2026-12-21T10:50:38.995Z",
   "user": {
     "login": "abameda",
     "name": "Abdelhmeed Elshorbagy",
@@ -11,12 +11,12 @@
   "totals": {
     "publicRepos": 12,
     "stars": 0,
-    "contributionsLastYear": 307,
-    "commitsLastYear": 275,
+    "contributionsLastYear": 311,
+    "commitsLastYear": 279,
     "pullRequestsLastYear": 21,
     "issuesLastYear": 0,
     "privateContributionsLastYear": 0,
-    "contributionsLast30Days": 17,
+    "contributionsLast30Days": 21,
     "currentStreakDays": 1,
     "longestStreakDays": 7,
     "busiestDay": {
@@ -29,72 +29,72 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 2568838,
+      "bytes": 2595498,
       "repos": 8,
-      "share": 0.6271
+      "share": 0.5145
+    },
+    {
+      "name": "Jupyter Notebook",
+      "color": "#DA5B0B",
+      "bytes": 1250658,
+      "repos": 1,
+      "share": 0.2479
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
       "bytes": 574434,
       "repos": 11,
-      "share": 0.1402
-    },
-    {
-      "name": "Jupyter Notebook",
-      "color": "#DA5B0B",
-      "bytes": 355737,
-      "repos": 1,
-      "share": 0.0868
+      "share": 0.1139
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "bytes": 212847,
+      "bytes": 221358,
       "repos": 11,
-      "share": 0.052
+      "share": 0.0439
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 160171,
+      "bytes": 177627,
       "repos": 2,
-      "share": 0.0391
+      "share": 0.0352
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "bytes": 158403,
+      "bytes": 158404,
       "repos": 5,
-      "share": 0.0387
+      "share": 0.0314
     },
     {
       "name": "Astro",
       "color": "#ff5a03",
       "bytes": 27546,
       "repos": 1,
-      "share": 0.0067
+      "share": 0.0055
     },
     {
       "name": "PowerShell",
       "color": "#012456",
       "bytes": 18648,
       "repos": 1,
-      "share": 0.0046
+      "share": 0.0037
     },
     {
       "name": "PLpgSQL",
       "color": "#336790",
       "bytes": 15963,
       "repos": 3,
-      "share": 0.0039
+      "share": 0.0032
     },
     {
       "name": "Batchfile",
       "color": "#C1F12E",
-      "bytes": 3224,
+      "bytes": 3232,
       "repos": 2,
-      "share": 0.0008
+      "share": 0.0006
     },
     {
       "name": "Shell",
@@ -106,13 +106,56 @@
   ],
   "repos": [
     {
+      "name": "Machine-Learning-Project",
+      "description": null,
+      "homepage": null,
+      "url": "https://github.com/abameda/Machine-Learning-Project",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-21T01:20:22Z",
+      "createdAt": "2026-12-19T05:17:35Z",
+      "primaryLanguage": "Jupyter Notebook",
+      "languages": [
+        {
+          "name": "Jupyter Notebook",
+          "color": "#DA5B0B",
+          "bytes": 1250658
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 100007
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 48599
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 40570
+        },
+        {
+          "name": "Batchfile",
+          "color": "#C1F12E",
+          "bytes": 2209
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 586
+        }
+      ]
+    },
+    {
       "name": "abameda",
       "description": null,
       "homepage": null,
       "url": "https://github.com/abameda/abameda",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-19T09:24:30Z",
+      "pushedAt": "2026-12-20T09:31:50Z",
       "createdAt": "2026-01-16T13:59:49Z",
       "primaryLanguage": "JavaScript",
       "languages": [
@@ -120,49 +163,6 @@
           "name": "JavaScript",
           "color": "#f1e05a",
           "bytes": 402144
-        }
-      ]
-    },
-    {
-      "name": "Machine-Learning-Project",
-      "description": null,
-      "homepage": null,
-      "url": "https://github.com/abameda/Machine-Learning-Project",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-19T05:22:35Z",
-      "createdAt": "2026-12-19T05:17:35Z",
-      "primaryLanguage": "Jupyter Notebook",
-      "languages": [
-        {
-          "name": "Jupyter Notebook",
-          "color": "#DA5B0B",
-          "bytes": 355737
-        },
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "bytes": 73347
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "bytes": 32059
-        },
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "bytes": 31143
-        },
-        {
-          "name": "Batchfile",
-          "color": "#C1F12E",
-          "bytes": 2201
-        },
-        {
-          "name": "HTML",
-          "color": "#e34c26",
-          "bytes": 585
         }
       ]
     },
@@ -2317,6 +2317,11 @@
       "date": "2026-12-20",
       "count": 0,
       "weekday": 0
+    },
+    {
+      "date": "2026-12-21",
+      "count": 4,
+      "weekday": 1
     }
   ]
 }
